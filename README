@@ -1,5 +1,15 @@
 PDF.JS WebJar
 
-More info: http://webjars.org
+More info: https://webjars.org
 
 Upstream: https://github.com/mozilla/pdf.js
+
+This WebJar is now a Classic WebJar and is deployable via https://webjars.org
+(choose the "Classic" type and "pdf-js", then pick a version).
+
+Its configuration lives in the webjars-classic repo:
+https://github.com/webjars/webjars-classic/blob/main/pdf-js.properties
+
+The pom.xml in this repo is no longer used for releases. Starting with 6.5.438,
+versions are published from the pdfjs-<version>-dist.zip asset on the upstream
+GitHub release, with the same Maven coordinates (org.webjars:pdf-js).
